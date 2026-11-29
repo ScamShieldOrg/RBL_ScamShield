@@ -1,0 +1,21 @@
+# ==============================================================================
+# ScamShield-VN: Project Dependencies
+# ==============================================================================
+
+# Core Testing & Framework
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# Pipeline Configuration & Environment
+pyyaml>=6.0.1
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Numerical Computing & Edge Classifier
+numpy>=1.26.0
+onnxruntime>=1.17.0
+
+# API Bridge & Data Validation
+fastapi>=0.109.0
+pydantic>=2.0.0
+uvicorn>=0.27.0

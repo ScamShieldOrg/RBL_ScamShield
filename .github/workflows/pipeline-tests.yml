@@ -21,12 +21,16 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
           cache: 'pip'
+          cache-dependency-path: 'requirements.txt'
 
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install pytest pyyaml requests fastapi pydantic uvicorn onnxruntime
+          pip install -r requirements.txt
 
       - name: Run Pipeline Unit Tests
+        env:
+          PYTHONPATH: .
+          PYTHONIOENCODING: utf-8
         run: |
           pytest tests/ -v
