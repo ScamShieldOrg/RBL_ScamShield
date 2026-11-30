@@ -1,0 +1,6 @@
+aspect,paper_target,observed,ci_95,concordant,criterion
+Deployment Footprint (MB),5.21,5.02,N/A,True,Observed <= 5.21 MB
+Footprint Reduction Ratio vs DistilBERT,49.14,50.92,N/A,True,Ratio >= 45.0x
+CPU Latency Speedup vs DistilBERT,163.12,15.95,N/A,True,Speedup >= 15.0x
+WBCE Recall Gain over BCE (pp),0.0,2.67,N/A,True,Delta Recall >= 0 pp (Positive Effect Direction)
+DistilBERT Reference Baseline F1 (%),96.3,97.01,"(94.9, 98.77)",True,|Observed - Target| <= 2.0 pp
